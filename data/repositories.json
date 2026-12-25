@@ -3591,117 +3591,17 @@
       "category": "devcontainer-features",
       "pagesUrl": null,
       "isUserRepo": true
-    },
-    {
-      "id": "feature-amazon-q-cli",
-      "name": "amazon-q-cli",
-      "full_name": "amazon-q-cli",
-      "description": "Installs Amazon Q CLI for AWS development",
-      "html_url": "https://github.com/jajera/features/tree/main/src/amazon-q-cli",
-      "homepage": "",
-      "language": "",
-      "topics": [
-        "devcontainer-feature"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "has_pages": false,
-      "created_at": "",
-      "updated_at": "",
-      "owner": {
-        "login": "jajera",
-        "avatar_url": "",
-        "html_url": "https://github.com/jajera"
-      },
-      "category": "devcontainer-features",
-      "pagesUrl": null,
-      "isUserRepo": true
-    },
-    {
-      "id": "feature-aws-sam-cli",
-      "name": "aws-sam-cli",
-      "full_name": "aws-sam-cli",
-      "description": "Installs AWS SAM CLI for serverless application development",
-      "html_url": "https://github.com/jajera/features/tree/main/src/aws-sam-cli",
-      "homepage": "",
-      "language": "",
-      "topics": [
-        "devcontainer-feature"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "has_pages": false,
-      "created_at": "",
-      "updated_at": "",
-      "owner": {
-        "login": "jajera",
-        "avatar_url": "",
-        "html_url": "https://github.com/jajera"
-      },
-      "category": "devcontainer-features",
-      "pagesUrl": null,
-      "isUserRepo": true
-    },
-    {
-      "id": "feature-gcloud-cli",
-      "name": "gcloud-cli",
-      "full_name": "gcloud-cli",
-      "description": "Installs Google Cloud CLI (gcloud) for Google Cloud Platform development.",
-      "html_url": "https://github.com/jajera/features/tree/main/src/gcloud-cli",
-      "homepage": "",
-      "language": "",
-      "topics": [
-        "devcontainer-feature"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "has_pages": false,
-      "created_at": "",
-      "updated_at": "",
-      "owner": {
-        "login": "jajera",
-        "avatar_url": "",
-        "html_url": "https://github.com/jajera"
-      },
-      "category": "devcontainer-features",
-      "pagesUrl": null,
-      "isUserRepo": true
-    },
-    {
-      "id": "feature-zip",
-      "name": "zip",
-      "full_name": "zip",
-      "description": "Installs zip and unzip CLI tools for compression and extraction.",
-      "html_url": "https://github.com/jajera/features/tree/main/src/zip",
-      "homepage": "",
-      "language": "",
-      "topics": [
-        "devcontainer-feature"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "has_pages": false,
-      "created_at": "",
-      "updated_at": "",
-      "owner": {
-        "login": "jajera",
-        "avatar_url": "",
-        "html_url": "https://github.com/jajera"
-      },
-      "category": "devcontainer-features",
-      "pagesUrl": null,
-      "isUserRepo": true
     }
   ],
   "metadata": {
-    "totalCount": 160,
+    "totalCount": 156,
     "categories": {
       "web-apps": 91,
       "terraform-modules": 56,
       "github-actions": 7,
-      "devcontainer-features": 6
+      "devcontainer-features": 2
     },
-    "lastUpdated": "2026-12-25T13:16:50.472Z",
+    "lastUpdated": "2026-12-25T22:35:37.097Z",
     "sources": {
       "users": [
         "jajera"
